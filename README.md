@@ -4,6 +4,10 @@ A serious AI product prototype for e-commerce assortment personalization. The sy
 
 The project runs on the Retailrocket eCommerce Dataset when available and includes a deterministic sample-data fallback so the full pipeline, tests, evaluation, and Streamlit app work out of the box.
 
+
+<img width="921" height="601" alt="image" src="https://github.com/user-attachments/assets/5c98ee07-dd4f-4ace-a2b8-c5c45a48336a" />
+
+
 ## Business Value
 
 Most recommendation systems optimize ranking quality and leave the final product decision to downstream rules. In a real merchandising surface, shelf space is scarce and every slot has trade-offs: expected revenue, margin, category repetition, novelty, inventory, and customer fatigue.
@@ -16,6 +20,8 @@ This prototype treats personalization as a constrained decision problem:
 - Report decision metrics such as objective value, regret proxy, constraint satisfaction, expected revenue, and expected margin.
 
 The result is a recommendation workflow that is easier to inspect, tune, and discuss with commercial stakeholders.
+<img width="921" height="498" alt="image" src="https://github.com/user-attachments/assets/2e0bbe2d-8455-40d8-8b28-60635ac9b447" />
+
 
 ## Decision-Focused Framing
 
@@ -45,6 +51,7 @@ predicted_score_i ≥ min_score
 expected_revenue_i ≥ min_expected_revenue
 inventory_i = available
 ```
+<img width="921" height="640" alt="image" src="https://github.com/user-attachments/assets/6d57d941-3a72-40a1-b964-a65ec7ce22e4" />
 
 Decision quality is evaluated with ranking metrics and downstream business metrics, including business objective value, decision regret proxy, optimizer diagnostics, expected revenue, expected margin, diversity, and repetitiveness. Score and expected revenue thresholds prevent the optimizer from filling shelves with near-zero-value items; they are relaxed only when no strict-eligible products remain.
 
